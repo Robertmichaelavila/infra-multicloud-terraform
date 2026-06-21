@@ -52,4 +52,21 @@ Sugestão de nome para o repositório
 
 Notas finais
 - Antes de commitar, verifique que não há `*.tfstate` locais nem diretórios `.terraform/` gerados.
-- Se quiser, eu crio um `terraform.tfvars.example` real com placeholders e atualizo o `.gitignore` caso deseje alterações.
+
+- Foi adicionada uma amostra de variáveis para o ambiente `dev`: `environments/dev/terraform.tfvars.example`.
+	- Como usar: copie e edite para criar o arquivo real (não commitável):
+
+```bash
+cp environments/dev/terraform.tfvars.example environments/dev/terraform.tfvars
+# editar environments/dev/terraform.tfvars e preencher valores reais
+```
+
+	- Para executar com o arquivo local:
+
+```bash
+terraform init
+terraform plan -var-file=environments/dev/terraform.tfvars
+terraform apply -var-file=environments/dev/terraform.tfvars
+```
+
+	- Atenção: não commite `environments/dev/terraform.tfvars` (já listado em `.gitignore`).
