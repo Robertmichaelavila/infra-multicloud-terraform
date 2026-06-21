@@ -1,0 +1,11 @@
+variable "gcp_vpc_name" {}
+variable "gcp_vpc_cidr" {}
+variable "gcp_subnet_name" {}
+variable "gcp_subnet_cidr" {}
+variable "gcp_vm_name" {}
+variable "gcp_vm_machine_type" {}
+variable "gcp_vm_disk_size" {}
+variable "gcp_vm_image" {}
+variable "gcp_ssh_public_key" {}
+variable "gcp_region" {}
+variable "gcp_zone" {}

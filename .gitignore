@@ -1,0 +1,22 @@
+.terraform/
+*.tfstate
+*.tfstate.backup
+.terraform.tfstate.d/
+crash.log
+*.log
+*.pem
+*.key
+id_rsa
+*.swp
+*.swo
+.DS_Store
+terraform.tfvars
+*.tfvars
+
+# Ignore editor and OS files
+/.idea/
+/.vscode/
+__pycache__/
+
+# Keep lockfile committed to pin provider versions
+# .terraform.lock.hcl
